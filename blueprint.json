@@ -1,0 +1,25 @@
+{
+  "name": "web-analytics",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Privacy-friendly web analytics like Plausible or Umami: a tiny cookieless tracking script, visitors, pageviews, bounce rate and visit duration, top pages, sources and UTM campaigns, countries and devices, custom events, goals and funnels, real-time visitors, shared dashboards. No IPs stored. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL or ClickHouse",
+    "Redis"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in plausible/analytics, umami-software/umami, PostHog web analytics, Matomo, GoatCounter, the Plausible data policy and GA4 default channel grouping (no code copied)"
+}
